@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sahil Sanjay Zade | Web Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    nav {
+      background: #111827;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+    /* Main Container */
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 40px auto;
+    }
+
+    /* Hero Section */
+    .profile {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+      padding: 55px 30px;
+      text-align: center;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 15px;
+    }
+
+    .profile h1 {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      color: #7dd3fc;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .profile-description {
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+      color: #e2e8f0;
+    }
+
+    /* Buttons */
+    .buttons {
+      margin-top: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      margin: 5px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .primary-btn {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    .primary-btn:hover {
+      background: white;
+    }
+
+    .secondary-btn {
+      border: 2px solid white;
+      color: white;
+    }
+
+    .secondary-btn:hover {
+      background: white;
+      color: #0f172a;
+    }
+
+    /* Sections */
+    .section {
+      background: white;
+      margin-top: 25px;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    }
+
+    .section h2 {
+      color: #111827;
+      margin-bottom: 15px;
+      font-size: 27px;
+    }
+
+    .section h2::after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 4px;
+      background: #2563eb;
+      margin-top: 7px;
+      border-radius: 5px;
+    }
+
+    /* Skills */
+    .skills {
+      margin-top: 15px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 9px 15px;
+      margin: 5px;
+      border-radius: 20px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .skills span:hover {
+      background: #1e40af;
+      transform: translateY(-3px);
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background: #f8fafc;
+      padding: 22px;
+      border-radius: 12px;
+      border-left: 5px solid #2563eb;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-card h3 {
+      margin-bottom: 8px;
+      color: #1e3a8a;
+    }
+
+    .project-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Contact */
+    .contact-info p {
+      margin: 10px 0;
+    }
+
+    .contact-info a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #111827;
+      color: white;
+      margin-top: 40px;
+      padding: 25px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 700px) {
+
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .profile h1 {
+        font-size: 30px;
+      }
+
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Sahil Zade</div>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section class="profile">
+
+      <!-- Rename your uploaded photo to profile.jpg -->
+      <img src="profile.jpg" alt="Sahil Sanjay Zade">
+
+      <h1>Sahil Sanjay Zade</h1>
+
+      <p class="role">
+        Web Developer
+      </p>
+
+      <p class="profile-description">
+        I'm a passionate web developer focused on creating clean,
+        modern, and responsive websites using HTML and CSS.
+        I enjoy turning creative ideas into functional web experiences.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn primary-btn">
+          View My Projects
+        </a>
+
+        <a href="#contact" class="btn secondary-btn">
+          Contact Me
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="section" id="about">
+
+      <h2>About Me</h2>
+
+      <p>
+        I am passionate about web development and enjoy building simple,
+        user-friendly websites. I love learning new technologies and
+        turning ideas into working projects.
+      </p>
+
+      <p style="margin-top: 10px;">
+        I am continuously improving my programming and web development
+        skills by creating practical projects and exploring new
+        technologies.
+      </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+
+      <h2>My Skills</h2>
+
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Java</span>
+        <span>C</span>
+        <span>C++</span>
+        <span>MySQL</span>
+      </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+
+      <h2>My Projects</h2>
+
+      <div class="projects">
+
+        <div class="project-card">
+          <h3>💳 Visiting Card</h3>
+
+          <p>
+            A clean and professional digital visiting card designed
+            to present personal information and contact details
+            in a simple format.
+          </p>
+        </div>
+
+
+        <div class="project-card">
+          <h3>🌐 Personal Portfolio</h3>
+
+          <p>
+            A responsive personal portfolio website created to
+            showcase my skills, projects, interests, and web
+            development journey.
+          </p>
+        </div>
+
+
+        <div class="project-card">
+          <h3>🧮 Calculator</h3>
+
+          <p>
+            A simple calculator project designed to perform
+            basic mathematical operations using an interactive
+            web interface.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+
+      <h2>Contact Me</h2>
+
+      <div class="contact-info">
+
+        <p>
+          📧 Email:
+          <a href="mailto:sahil.zade@example.com">
+            sahil.zade@example.com
+          </a>
+        </p>
+
+        <p>
+          💻 GitHub:
+          <a href="https://github.com/sahilzade2005-glitch" target="_blank">
+            github.com/sahilzade
+          </a>
+        </p>
+
+        <p>
+          🔗 LinkedIn:
+          <a href="https://www.linkedin.com/in/sahil-zade-593896343/" target="_blank">
+            linkedin.com/in/sahilzade
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      © 2026 Sahil Sanjay Zade. All Rights Reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
